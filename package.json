@@ -1,0 +1,30 @@
+{
+  "name": "farhan-gaming-panel",
+  "version": "1.0.0",
+  "description": "FARHAN GAMING PANEL - Advanced Gaming Control Panel",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win",
+    "pack": "electron-builder --dir"
+  },
+  "author": "Farhan Gaming",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^33.4.11",
+    "electron-builder": "^25.0.0"
+  },
+  "build": {
+    "appId": "com.farhangaming.panel",
+    "productName": "FARHAN GAMING PANEL",
+    "win": {
+      "target": "portable",
+      "icon": "assets/icon.ico",
+      "requestedExecutionLevel": "requireAdministrator"
+    },
+    "files": [
+      "src/**/*",
+      "assets/**/*"
+    ]
+  }
+}
